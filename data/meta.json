@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-11-28T19:52:16Z",
-  "generated_date": "November 28, 2026",
+  "generated_utc": "2026-11-29T06:52:40Z",
+  "generated_date": "November 29, 2026",
   "source": "https://www.aa.org",
   "total_pdfs": 2191,
-  "pages_crawled": 5452,
+  "pages_crawled": 5451,
   "broken_links": 29,
   "total_bytes": 1633453164,
   "categories": {
@@ -121,14 +121,14 @@
     "Newsletters & Bulletins": 1
   },
   "http": {
-    "http_ok": 7677,
+    "http_ok": 7676,
     "http_403": 10,
     "http_404": 12,
     "http_fail": 5
   },
   "pdf_hosts_seen": {
     "www.aa.org": 4542,
-    "aaws.widen.net": 2972,
+    "aaws.widen.net": 2980,
     "www.aagrapevine.org": 6
   },
   "pdf_hosts_skipped": {}
