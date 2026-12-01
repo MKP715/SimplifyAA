@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-11-30T07:35:33Z",
-  "generated_date": "November 30, 2026",
+  "generated_utc": "2026-12-01T01:39:56Z",
+  "generated_date": "December 01, 2026",
   "source": "https://www.aa.org",
   "total_pdfs": 2191,
   "pages_crawled": 5451,
   "broken_links": 29,
-  "total_bytes": 1633453164,
+  "total_bytes": 1633662900,
   "categories": {
     "Newsletter: Box 4-5-9": 304,
     "Big Book, Steps & Traditions": 231,
@@ -108,7 +108,7 @@
   "translated_documents": 1836,
   "added_since_last_run": 0,
   "removed_since_last_run": 0,
-  "revised_since_last_run": 0,
+  "revised_since_last_run": 1,
   "item_code_families": {
     "Forms, Catalogs & Order Blanks": 725,
     "Pamphlets & Booklets": 182,

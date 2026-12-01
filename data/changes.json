@@ -1,16 +1,47 @@
 {
   "latest": {
-    "generated_utc": "2026-11-30T07:35:33Z",
+    "generated_utc": "2026-12-01T01:39:56Z",
     "total": 2191,
     "first_run": false,
     "added_count": 0,
     "removed_count": 0,
-    "revised_count": 0,
+    "revised_count": 1,
     "added": [],
     "removed": [],
-    "revised": []
+    "revised": [
+      {
+        "title": "Hoja informativa de la S\u00e9ptima Tradici\u00f3n \u2013\u2013 Sus contribuciones de la S\u00e9ptima Tradici\u00f3n",
+        "url": "https://aaws.widen.net/content/fubq3i4z4h/pdf/sf-203_7th_tradition_fact_sheet_online.pdf",
+        "item_code": "SF-203",
+        "category": "Forms, Catalogs & Order Blanks",
+        "language": "Spanish",
+        "previous_modified": "2026-11-04",
+        "last_modified": "2026-11-30"
+      }
+    ]
   },
   "runs": [
+    {
+      "generated_utc": "2026-12-01T01:39:56Z",
+      "total": 2191,
+      "first_run": false,
+      "added_count": 0,
+      "removed_count": 0,
+      "revised_count": 1,
+      "added": [],
+      "removed": [],
+      "revised": [
+        {
+          "title": "Hoja informativa de la S\u00e9ptima Tradici\u00f3n \u2013\u2013 Sus contribuciones de la S\u00e9ptima Tradici\u00f3n",
+          "url": "https://aaws.widen.net/content/fubq3i4z4h/pdf/sf-203_7th_tradition_fact_sheet_online.pdf",
+          "item_code": "SF-203",
+          "category": "Forms, Catalogs & Order Blanks",
+          "language": "Spanish",
+          "previous_modified": "2026-11-04",
+          "last_modified": "2026-11-30"
+        }
+      ]
+    },
     {
       "generated_utc": "2026-11-30T07:35:33Z",
       "total": 2191,
@@ -2172,27 +2203,6 @@
       "added": [],
       "removed": [],
       "revised": []
-    },
-    {
-      "generated_utc": "2026-11-06T23:00:05Z",
-      "total": 2501,
-      "first_run": false,
-      "added_count": 0,
-      "removed_count": 0,
-      "revised_count": 1,
-      "added": [],
-      "removed": [],
-      "revised": [
-        {
-          "title": "Inside A.A. - Understanding the Fellowship and its Services",
-          "url": "https://aaws.widen.net/content/pi33ouwayt/pdf/p-18_inside_aa_online.pdf",
-          "item_code": "P-18",
-          "category": "Pamphlets & Booklets",
-          "language": "English",
-          "previous_modified": "2024-02-01",
-          "last_modified": "2026-11-06"
-        }
-      ]
     }
   ]
 }
