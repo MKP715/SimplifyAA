@@ -1,434 +1,33 @@
 {
   "latest": {
-    "generated_utc": "2026-12-02T01:56:39Z",
-    "total": 2494,
+    "generated_utc": "2026-12-03T06:49:57Z",
+    "total": 2511,
     "first_run": false,
-    "added_count": 320,
-    "removed_count": 17,
-    "revised_count": 0,
+    "added_count": 20,
+    "removed_count": 3,
+    "revised_count": 2,
     "added": [
       {
-        "title": "Markings - Excerpts From \"The Archives\" At The International Convention, Seattle - Part 2",
-        "url": "https://www.aa.org/sites/default/files/newsletters/marking_1991_1.pdf",
-        "item_code": "",
-        "category": "Conventions & Events",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Fall 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_fall_2008.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Fall 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_fall_2009.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Fall 2010",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_fall_2010.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Fall 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_fall_2011.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Fall 2012",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_fall_2012.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Spring 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_spring_2008.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Spring 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_spring_2009.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Spring 2010",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_spring_2010.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Spring 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_spring_2011.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Spring 2012",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_spring_2012.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Summer 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_summer_2008.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Summer 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_summer_2009.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Summer 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_summer_2011.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Summer 2012",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_summer_2012.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Winter 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_winter_2008.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Winter 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_winter_2009.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Sharing From Behind the Walls - Winter 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-97_winter_2011.pdf",
-        "item_code": "F-97",
-        "category": "Corrections",
-        "language": "English"
-      },
-      {
-        "title": "Actualizaci\u00f3n de la aplicaci\u00f3n Everything AA",
-        "url": "https://www.aa.org/sites/default/files/literature/SP_EAA_App_5.3_Released.pdf",
-        "item_code": "",
-        "category": "Flyers & Announcements",
-        "language": "Spanish"
-      },
-      {
-        "title": "Everything AA App Update",
-        "url": "https://www.aa.org/sites/default/files/literature/EAA_App_5.3_Released.pdf",
-        "item_code": "",
-        "category": "Flyers & Announcements",
-        "language": "English"
-      },
-      {
-        "title": "Mise \u00e0 jour de l\u2019application Everything AA",
-        "url": "https://www.aa.org/sites/default/files/literature/FR_EAA_App_5.3_Released.pdf",
-        "item_code": "",
-        "category": "Flyers & Announcements",
+        "title": "03. DEUXI\u00c8ME PARTIE - (Pages 308 \u00e0 480)",
+        "url": "https://www.aa.org/sites/default/files/2026-12/FB-1_Personal_Stories_Part_II_They_Stopped_in_Time_pg_307-480.pdf",
+        "item_code": "FB-1",
+        "category": "Big Book, Steps & Traditions",
         "language": "French"
       },
       {
-        "title": "About A.A. - About the Committee on Professional Relations\u2026",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-13_summer1972.pdf",
-        "item_code": "F-13",
-        "category": "Newsletter: About A.A.",
-        "language": "English"
-      },
-      {
-        "title": "About A.A. - This is No. 2 \u2026",
-        "url": "https://www.aa.org/sites/default/files/newsletters/f-13_fall1973.pdf",
-        "item_code": "F-13",
-        "category": "Newsletter: About A.A.",
-        "language": "English"
-      },
-      {
-        "title": "Box 4-5-9 - February-March 1993",
-        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar93.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
+        "title": "07. Au secours des autres - (Pages 101 \u00e0 117)",
+        "url": "https://www.aa.org/sites/default/files/2026-12/FB-1_Chapter_7_pg_101-117.pdf",
+        "item_code": "FB-1",
+        "category": "Big Book, Steps & Traditions",
         "language": "French"
       },
       {
-        "title": "Box 4-5-9 - February-March 1993",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar93.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
+        "title": "07. Trabajando con los Dem\u00e1s - (P\u00e1ginas 89-104)",
+        "url": "https://www.aa.org/sites/default/files/2026-12/SB-1_Chapter_7_pg_89-104.pdf",
+        "item_code": "SB-1",
+        "category": "Big Book, Steps & Traditions",
         "language": "Spanish"
       },
-      {
-        "title": "Box 4-5-9 - February-March 1998",
-        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar98.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "French"
-      },
-      {
-        "title": "Box 4-5-9 - September 2004",
-        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459augsept04.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "French"
-      },
-      {
-        "title": "Box 459 - \"48,000 A.A.s Meet in Seattle\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_aug-sept90.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - \"El Grupo Base: El Latido del Coraz\u00f3n de A.A.\" Nuevo Librillo del Grapevine",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept93.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - \"Espiritu de Sacrificio\" da el tono de la Conferencia de la Conferencia de Servicios Generales",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may94.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - \"Nueva apariencia\" para la literatura de A.A.",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar89.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - \"Transm\u00edtelo: hacia el Siglo XXI\" una celebraci\u00f3n de 65 a\u00f1os de libertad",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept00.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - ' L'esprit de sacrifice ' donne le ton \u00e0 la Conf\u00e9rence des Services g\u00e9n\u00e9raux",
-        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_april-may94.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "French"
-      },
-      {
-        "title": "Box 459 - 'A.A. Meeting' - in the Park, Past the Lua Lounge",
-        "url": "https://www.aa.org/sites/default/files/newsletters/1998_FebruaryMarch_Box459.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 'Pass It On-Into the 21st Century' Celebrating 65 Years of Freedom",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_aug-sept00.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 'Reuni\u00f3n de A.A.' en el parque, justo detr\u00e1s del Lua Lounge",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar98.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 'Spirit of Sacrifice' Sets the Tone of the General Service Conference",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_april-may94.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 13 Reunion de Servicio Mundial: Volver a lo b\u00e1sico",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar95.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 13th World Service Meeting Delegates Plug In to Unity",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_feb-mar95.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 15 Reuni\u00f3n de Servicio Mundial",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar99_0.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 15th World Service Meeting",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_feb-mar99.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 1992 Membership Survey Form Gets a Facelift",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_feb-mar92.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 1995 International Convention Most Frequently Asked Questions",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_feb-mar94.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 38th \"Singleness of Purpose...\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_april-may88.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 38th General Service Conference - \"Our Singleness of Purpose - Key to Unity\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july88.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 39th General Service Conference \u2014 \"Anonymity \u2014 Living Our Traditions\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july89.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 40th General Service Conference \u2014 \"The Home Group \u2014 Our Responsibility and Link to A.A.'s Future\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july90.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 41 Conferencia de Servicios Generales \u2014 \"El Apadrinamiento: Gratitud en Acci\u00f3n\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july91.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 41st General Service Conference \u2014 \"Sponsorship: Gratitude in Action\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july91.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 42nd General Service Conference \u2014 \"The A.A. Message in a Changing World\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july92.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 43rd General Service Conference \"A.A. Takes Its Inventory \u2014 The General Service Conference Structure\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july93.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 43\u2019 Conferencia de Servicios Generales \"A.A. Hace su Inventario o - la Estructura de la Conferencia de Servicios Generales\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july93.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 44a Conferencia de Servicios Generales \"El Esp\u00edritu de Sacrificio\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july94.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 44th General Service Conference \"Spirit of Sacrifice\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july94.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 45th General Service Conference \"Pass It On \u2014 Our Three Legacies\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july95.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 46th General Service Conference \"Preserving Our Fellowship \u2014 Our Challenge\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july96.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 47th General Service Conference \"Spirituality \u2014 Our Foundation\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july97.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      },
-      {
-        "title": "Box 459 - 48,000 A.A. se re\u00fanen en Seattle",
-        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept90.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "Spanish"
-      },
-      {
-        "title": "Box 459 - 48,000 membres des AA se r\u00e9unissent \u00e0 Seattle",
-        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept90.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "French"
-      },
-      {
-        "title": "Box 459 - 48th General Service Conference \"Our Twelfth Step Work\"",
-        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_june-july98.pdf",
-        "item_code": "",
-        "category": "Newsletter: Box 4-5-9",
-        "language": "English"
-      }
-    ],
-    "removed": [
       {
         "title": "Partages Derri\u00e8re les murs - Automne 2008",
         "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2008.pdf",
@@ -549,9 +148,244 @@
         "language": "French"
       }
     ],
-    "revised": []
+    "removed": [
+      {
+        "title": "03. DEUXI\u00c8ME PARTIE - (Pages 308 \u00e0 480)",
+        "url": "https://www.aa.org/sites/default/files/2021-11/fr_bigbook_personalstories_partII.pdf",
+        "item_code": "",
+        "category": "Big Book, Steps & Traditions",
+        "language": "French"
+      },
+      {
+        "title": "07. Au secours des autres - (Pages 101 \u00e0 117)",
+        "url": "https://www.aa.org/sites/default/files/2021-11/fr_bigbook_chapt7.pdf",
+        "item_code": "",
+        "category": "Big Book, Steps & Traditions",
+        "language": "French"
+      },
+      {
+        "title": "07. Trabajando con los Dem\u00e1s - (P\u00e1ginas 89-103)",
+        "url": "https://www.aa.org/sites/default/files/2021-11/sp_bigbookchapter7.pdf",
+        "item_code": "",
+        "category": "Big Book, Steps & Traditions",
+        "language": "Spanish"
+      }
+    ],
+    "revised": [
+      {
+        "title": "Hoja informativa de la S\u00e9ptima Tradici\u00f3n \u2013\u2013 Sus contribuciones de la S\u00e9ptima Tradici\u00f3n",
+        "url": "https://aaws.widen.net/content/fubq3i4z4h/pdf/sf-203_7th_tradition_fact_sheet_online.pdf",
+        "item_code": "SF-203",
+        "category": "Forms, Catalogs & Order Blanks",
+        "language": "Spanish",
+        "previous_modified": "2026-11-30",
+        "last_modified": "2026-12-02"
+      },
+      {
+        "title": "A.A. as a Resource for the Health Care Professional",
+        "url": "https://aaws.widen.net/content/tsrr4le7e4/pdf/p-23_aa_resource_hcp_online.pdf",
+        "item_code": "P-23",
+        "category": "Cooperation with the Professional Community",
+        "language": "English",
+        "previous_modified": "2026-11-24",
+        "last_modified": "2026-12-02"
+      }
+    ]
   },
   "runs": [
+    {
+      "generated_utc": "2026-12-03T06:49:57Z",
+      "total": 2511,
+      "first_run": false,
+      "added_count": 20,
+      "removed_count": 3,
+      "revised_count": 2,
+      "added": [
+        {
+          "title": "03. DEUXI\u00c8ME PARTIE - (Pages 308 \u00e0 480)",
+          "url": "https://www.aa.org/sites/default/files/2026-12/FB-1_Personal_Stories_Part_II_They_Stopped_in_Time_pg_307-480.pdf",
+          "item_code": "FB-1",
+          "category": "Big Book, Steps & Traditions",
+          "language": "French"
+        },
+        {
+          "title": "07. Au secours des autres - (Pages 101 \u00e0 117)",
+          "url": "https://www.aa.org/sites/default/files/2026-12/FB-1_Chapter_7_pg_101-117.pdf",
+          "item_code": "FB-1",
+          "category": "Big Book, Steps & Traditions",
+          "language": "French"
+        },
+        {
+          "title": "07. Trabajando con los Dem\u00e1s - (P\u00e1ginas 89-104)",
+          "url": "https://www.aa.org/sites/default/files/2026-12/SB-1_Chapter_7_pg_89-104.pdf",
+          "item_code": "SB-1",
+          "category": "Big Book, Steps & Traditions",
+          "language": "Spanish"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Automne 2008",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2008.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Automne 2009",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2009.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Automne 2010",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2010.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Automne 2011",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2011.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Automne 2012",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2012.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Hiver 2008",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_winter_2008.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Hiver 2009",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_winter_2009.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Hiver 2011",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_winter_2011.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Printemps 2008",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2008.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Printemps 2009",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2009.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Printemps 2010",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2010.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Printemps 2011",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2011.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - Printemps 2012",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2012.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2008",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2008.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2009",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2009.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2011",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2011.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        },
+        {
+          "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2012",
+          "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2012.pdf",
+          "item_code": "FF-97",
+          "category": "Corrections",
+          "language": "French"
+        }
+      ],
+      "removed": [
+        {
+          "title": "03. DEUXI\u00c8ME PARTIE - (Pages 308 \u00e0 480)",
+          "url": "https://www.aa.org/sites/default/files/2021-11/fr_bigbook_personalstories_partII.pdf",
+          "item_code": "",
+          "category": "Big Book, Steps & Traditions",
+          "language": "French"
+        },
+        {
+          "title": "07. Au secours des autres - (Pages 101 \u00e0 117)",
+          "url": "https://www.aa.org/sites/default/files/2021-11/fr_bigbook_chapt7.pdf",
+          "item_code": "",
+          "category": "Big Book, Steps & Traditions",
+          "language": "French"
+        },
+        {
+          "title": "07. Trabajando con los Dem\u00e1s - (P\u00e1ginas 89-103)",
+          "url": "https://www.aa.org/sites/default/files/2021-11/sp_bigbookchapter7.pdf",
+          "item_code": "",
+          "category": "Big Book, Steps & Traditions",
+          "language": "Spanish"
+        }
+      ],
+      "revised": [
+        {
+          "title": "Hoja informativa de la S\u00e9ptima Tradici\u00f3n \u2013\u2013 Sus contribuciones de la S\u00e9ptima Tradici\u00f3n",
+          "url": "https://aaws.widen.net/content/fubq3i4z4h/pdf/sf-203_7th_tradition_fact_sheet_online.pdf",
+          "item_code": "SF-203",
+          "category": "Forms, Catalogs & Order Blanks",
+          "language": "Spanish",
+          "previous_modified": "2026-11-30",
+          "last_modified": "2026-12-02"
+        },
+        {
+          "title": "A.A. as a Resource for the Health Care Professional",
+          "url": "https://aaws.widen.net/content/tsrr4le7e4/pdf/p-23_aa_resource_hcp_online.pdf",
+          "item_code": "P-23",
+          "category": "Cooperation with the Professional Community",
+          "language": "English",
+          "previous_modified": "2026-11-24",
+          "last_modified": "2026-12-02"
+        }
+      ]
+    },
     {
       "generated_utc": "2026-12-02T01:56:39Z",
       "total": 2494,
@@ -3264,17 +3098,6 @@
           "last_modified": "2026-11-09"
         }
       ]
-    },
-    {
-      "generated_utc": "2026-11-09T05:46:08Z",
-      "total": 2501,
-      "first_run": false,
-      "added_count": 0,
-      "removed_count": 0,
-      "revised_count": 0,
-      "added": [],
-      "removed": [],
-      "revised": []
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-02T01:56:39Z",
-  "generated_date": "December 02, 2026",
+  "generated_utc": "2026-12-03T06:49:57Z",
+  "generated_date": "December 03, 2026",
   "source": "https://www.aa.org",
-  "total_pdfs": 2494,
-  "pages_crawled": 5448,
+  "total_pdfs": 2511,
+  "pages_crawled": 5449,
   "broken_links": 29,
-  "total_bytes": 2352854609,
+  "total_bytes": 2356275319,
   "categories": {
     "Newsletter: Box 4-5-9": 601,
+    "Corrections": 237,
     "Big Book, Steps & Traditions": 231,
-    "Corrections": 220,
     "Newsletter: About A.A.": 200,
     "Flyers & Announcements": 177,
     "Regional Forums": 103,
@@ -48,7 +48,7 @@
   },
   "sections": {
     "Newsletters": 1039,
-    "Carrying the Message": 403,
+    "Carrying the Message": 420,
     "Literature": 350,
     "Forms & Catalogs": 219,
     "Conference & Events": 137,
@@ -63,7 +63,7 @@
   "languages": {
     "English": 940,
     "Spanish": 798,
-    "French": 756
+    "French": 773
   },
   "topics": {
     "Newsletter": 730,
@@ -104,30 +104,30 @@
     "Family": 7,
     "Military": 3
   },
-  "translation_groups": 725,
-  "translated_documents": 2132,
-  "added_since_last_run": 320,
-  "removed_since_last_run": 17,
-  "revised_since_last_run": 0,
+  "translation_groups": 724,
+  "translated_documents": 2146,
+  "added_since_last_run": 20,
+  "removed_since_last_run": 3,
+  "revised_since_last_run": 2,
   "item_code_families": {
-    "Forms, Catalogs & Order Blanks": 727,
+    "Forms, Catalogs & Order Blanks": 744,
     "Pamphlets & Booklets": 182,
     "Service Material": 136,
     "A.A. Guidelines": 63,
-    "Books & Big Book": 34,
+    "Books & Big Book": 37,
     "Committee Workbooks": 21,
     "Displays & Wallet Cards": 9,
     "Conference & Forum Materials": 2,
     "Newsletters & Bulletins": 1
   },
   "http": {
-    "http_ok": 7976,
+    "http_ok": 7994,
     "http_403": 10,
     "http_404": 12,
     "http_fail": 5
   },
   "pdf_hosts_seen": {
-    "www.aa.org": 5596,
+    "www.aa.org": 5734,
     "aaws.widen.net": 2980,
     "www.aagrapevine.org": 6
   },
