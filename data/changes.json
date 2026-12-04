@@ -1,43 +1,913 @@
 {
   "latest": {
-    "generated_utc": "2026-12-04T07:42:45Z",
-    "total": 2510,
+    "generated_utc": "2026-12-04T20:40:16Z",
+    "total": 2263,
     "first_run": false,
-    "added_count": 0,
-    "removed_count": 1,
-    "revised_count": 2,
-    "added": [],
-    "removed": [
+    "added_count": 3,
+    "removed_count": 250,
+    "revised_count": 0,
+    "added": [
       {
-        "title": "The A.A. Group",
-        "url": "https://www.aa.org/sites/default/files/literature/assets/p-16_theaagroup.pdf",
-        "item_code": "P-16",
-        "category": "Pamphlets & Booklets",
-        "language": "English"
-      }
-    ],
-    "revised": [
-      {
-        "title": "Informations sur la Septi\u00e8me Tradition - Vos contributions \u00e0 la Septi\u00e8me Tradition",
-        "url": "https://aaws.widen.net/content/stn72z2jxl/pdf/ff-203_7th_tradition_fact_sheet_online.pdf",
-        "item_code": "FF-203",
-        "category": "Finance & Self-Support",
-        "language": "French",
-        "previous_modified": "2026-11-04",
-        "last_modified": "2026-12-03"
+        "title": "Box 459 - La Junta de Servicios Generales da la bienvenida a tres nuevos custodios clase B",
+        "url": "https://www.aa.org/sites/default/files/newsletters/SF-36_Box_459_Fall_2026.pdf",
+        "item_code": "SF-36",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
       },
       {
-        "title": "Diff\u00e9rentes avenues vers la spiritualit\u00e9",
-        "url": "https://aaws.widen.net/content/vt92wmivg7/pdf/fp-84_many_paths_to_spirituality_online.pdf",
-        "item_code": "FP-84",
-        "category": "Pamphlets & Booklets",
-        "language": "French",
-        "previous_modified": "2025-08-28",
-        "last_modified": "2026-12-03"
+        "title": "Box 459 \u2013 Fall 2026",
+        "url": "https://www.aa.org/sites/default/files/newsletters/F-36_Box_459_Fall_2026.pdf",
+        "item_code": "F-36",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "English"
+      },
+      {
+        "title": "Cette \u00e9dition",
+        "url": "https://www.aa.org/sites/default/files/newsletters/FF-36_Box_459_Fall_2026.pdf",
+        "item_code": "FF-36",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
       }
-    ]
+    ],
+    "removed": [
+      {
+        "title": "Box 4-5-9 - February-March 1993",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar93.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 4-5-9 - February-March 1993",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar93.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 4-5-9 - February-March 1998",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar98.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 4-5-9 - September 2004",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459augsept04.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 4-5-9 - September 2004",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459augsept04.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 4-5-9 - Spring 2012",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_spring12_0.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - \"El Grupo Base: El Latido del Coraz\u00f3n de A.A.\" Nuevo Librillo del Grapevine",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept93.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - \"Espiritu de Sacrificio\" da el tono de la Conferencia de la Conferencia de Servicios Generales",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may94.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - \"Nueva apariencia\" para la literatura de A.A.",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar89.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - \"Transm\u00edtelo: hacia el Siglo XXI\" una celebraci\u00f3n de 65 a\u00f1os de libertad",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept00.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - ' L'esprit de sacrifice ' donne le ton \u00e0 la Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_april-may94.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 'Reuni\u00f3n de A.A.' en el parque, justo detr\u00e1s del Lua Lounge",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar98.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 13 Reunion de Servicio Mundial: Volver a lo b\u00e1sico",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar95.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 15 Reuni\u00f3n de Servicio Mundial",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar99_0.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 18E R\u00e9union mondiale du Service \u2018Une r\u00e9union\u2014Plusieurs langues\u2014Un Mouvement\u2019",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_febmar05.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 38th \"Singleness of Purpose...\"",
+        "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_april-may88.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "English"
+      },
+      {
+        "title": "Box 459 - 41 Conferencia de Servicios Generales \u2014 \"El Apadrinamiento: Gratitud en Acci\u00f3n\"",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july91.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 43\u2019 Conferencia de Servicios Generales \"A.A. Hace su Inventario o - la Estructura de la Conferencia de Servicios Generales\"",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july93.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 44a Conferencia de Servicios Generales \"El Esp\u00edritu de Sacrificio\"",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july94.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 48,000 A.A. se re\u00fanen en Seattle",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept90.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 48,000 membres des AA se r\u00e9unissent \u00e0 Seattle",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept90.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 50a Conferencia de Servicios Generales \"Confiar nuestro futuro a los principios de A.A.\"",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july00.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 51a Conferencia de Servicios Generales \"Amor y Servicio\"",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july01.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 51e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u2039\u2039Amour et Service \u203a\u203a",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july01.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 52e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u00ab Partager les \u00c9tapes, les Traditions et les Concepts \u00bb",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july02.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 52\u00aa Conferencia de Servicios Generales \u201cCompartiendo los Pasos, las Tradiciones y los Conceptos\u201d",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july02.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 53e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u00ab Vivre les principes des AA par le parrainage \u00bb",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july03.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 54e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u00ab Notre Unicit\u00e9 de but\u2014Pierre angulaire des AA \u00bb",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july04.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 55e Conf\u00e9rence des Services g\u00e9n\u00e9raux : Les bases de notre groupe d\u2019attache \u2014 Le R\u00e9tablissement, l\u2019Unit\u00e9 et le Service",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_jun-july05.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 56,000 A.A. celebran el 60 aniversario de A.A.",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept95.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 56,000 personnes c\u00e9l\u00e8brent le soixanti\u00e8me anniversaire des AA",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept95.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 56e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july06.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 57 a\u00f1os - d\u00eda a d\u00eda",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_oct-nov99.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - 57e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july07.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 58e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_jun-july08.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 59e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_summer09.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - 70 ans et c\u2019est pas fini : Le \u00ab texte de base \u00bb des AA \u00e9tablit une nouvelle marque",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_fall09.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - <<La Septi\u00e8me Tradition - un point tournant>> Th\u00e8me de la 37e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july87.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - A l'occasion de son 50e anniversaire, le <<Big Book>> est reconnu comme le parrain le plus efficace dans AA",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept89.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - A.A. Llega a la Edad de la [Computadora]",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept87.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - A.A. \u00e0 l'\u00e8re de L'Ordinateur",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept87.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Autres questions sur l'anonymat",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_spring13.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Avez-vous r\u00e9fl\u00e9chi \u00e0 l'anonymat derni\u00e8rement?",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept88.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Cinquante-sept ans ! \u2014 Un jour \u00e0 la fois",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov99.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Comit\u00e9s de custodios preparan el terreno para la Conferencia",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may89.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - Comment est n\u00e9 le premier district hispanique de Los Angeles",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept02.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Comment les groupes r\u00e9agissent-ils face aux probl\u00e8mes de d\u00e9m\u00e9nagement?",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov93.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Confinada a casa \u2014 pero no sola ni lejos de A.A.",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may02_1.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - Confin\u00e9e \u00e0 la maison - elle n'est ni seule ni coup\u00e9e des AA",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_april-may02.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Convenci\u00f3n de 1990: Nos Veremos en Seattle",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_oct-nov86.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - Convenci\u00f3n Internacional de 1995 Preguntas m\u00e1s frecuentes",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar94_0.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - Cuarta Edici\u00f3n del Libro Grande: reflejo de la diversidad de la Comunidad hoy en d\u00eda",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_oct-nov01.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - Cure de rajeunissement du questionnaire se rapportant au sondage sur les membres",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar92.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - C\u00e9l\u00e9brations du 75e anniversaire des AA",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_fall10.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - C\u00edrculo de sobriedad cada vez m\u00e1s amplios caracterizan la Convenci\u00f3n Nativoamericana",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept98.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - C\u00f3mo se origin\u00f3 el primer distrito de habla hispana de L.A.",
+        "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept02.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "Spanish"
+      },
+      {
+        "title": "Box 459 - Des cercles d'abstinence de plus en plus grans marquent le Congr\u00e8s international AA des Am\u00e9rindiens",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept98.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Des membres tendent la main aux AA du Dakota Nord inond\u00e9",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept97.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Des radioamateurs transportent le mouvement et r\u00e9chauffent les ondes",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov92.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      },
+      {
+        "title": "Box 459 - Des t\u00e9moignages pr\u00e9sentement en r\u00e9vision pour inclusion possible dans la quatri\u00e8me \u00e9dition du Big Book AA",
+        "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov97.pdf",
+        "item_code": "",
+        "category": "Newsletter: Box 4-5-9",
+        "language": "French"
+      }
+    ],
+    "revised": []
   },
   "runs": [
+    {
+      "generated_utc": "2026-12-04T20:40:16Z",
+      "total": 2263,
+      "first_run": false,
+      "added_count": 3,
+      "removed_count": 250,
+      "revised_count": 0,
+      "added": [
+        {
+          "title": "Box 459 - La Junta de Servicios Generales da la bienvenida a tres nuevos custodios clase B",
+          "url": "https://www.aa.org/sites/default/files/newsletters/SF-36_Box_459_Fall_2026.pdf",
+          "item_code": "SF-36",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 \u2013 Fall 2026",
+          "url": "https://www.aa.org/sites/default/files/newsletters/F-36_Box_459_Fall_2026.pdf",
+          "item_code": "F-36",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "English"
+        },
+        {
+          "title": "Cette \u00e9dition",
+          "url": "https://www.aa.org/sites/default/files/newsletters/FF-36_Box_459_Fall_2026.pdf",
+          "item_code": "FF-36",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        }
+      ],
+      "removed": [
+        {
+          "title": "Box 4-5-9 - February-March 1993",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar93.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 4-5-9 - February-March 1993",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar93.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 4-5-9 - February-March 1998",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar98.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 4-5-9 - September 2004",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459augsept04.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 4-5-9 - September 2004",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459augsept04.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 4-5-9 - Spring 2012",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_spring12_0.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - \"El Grupo Base: El Latido del Coraz\u00f3n de A.A.\" Nuevo Librillo del Grapevine",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept93.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - \"Espiritu de Sacrificio\" da el tono de la Conferencia de la Conferencia de Servicios Generales",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may94.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - \"Nueva apariencia\" para la literatura de A.A.",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar89.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - \"Transm\u00edtelo: hacia el Siglo XXI\" una celebraci\u00f3n de 65 a\u00f1os de libertad",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept00.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - ' L'esprit de sacrifice ' donne le ton \u00e0 la Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_april-may94.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 'Reuni\u00f3n de A.A.' en el parque, justo detr\u00e1s del Lua Lounge",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar98.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 13 Reunion de Servicio Mundial: Volver a lo b\u00e1sico",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar95.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 15 Reuni\u00f3n de Servicio Mundial",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar99_0.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 18E R\u00e9union mondiale du Service \u2018Une r\u00e9union\u2014Plusieurs langues\u2014Un Mouvement\u2019",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_febmar05.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 38th \"Singleness of Purpose...\"",
+          "url": "https://www.aa.org/sites/default/files/newsletters/en_box459_april-may88.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "English"
+        },
+        {
+          "title": "Box 459 - 41 Conferencia de Servicios Generales \u2014 \"El Apadrinamiento: Gratitud en Acci\u00f3n\"",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july91.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 43\u2019 Conferencia de Servicios Generales \"A.A. Hace su Inventario o - la Estructura de la Conferencia de Servicios Generales\"",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july93.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 44a Conferencia de Servicios Generales \"El Esp\u00edritu de Sacrificio\"",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july94.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 48,000 A.A. se re\u00fanen en Seattle",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept90.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 48,000 membres des AA se r\u00e9unissent \u00e0 Seattle",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept90.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 50a Conferencia de Servicios Generales \"Confiar nuestro futuro a los principios de A.A.\"",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july00.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 51a Conferencia de Servicios Generales \"Amor y Servicio\"",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july01.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 51e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u2039\u2039Amour et Service \u203a\u203a",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july01.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 52e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u00ab Partager les \u00c9tapes, les Traditions et les Concepts \u00bb",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july02.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 52\u00aa Conferencia de Servicios Generales \u201cCompartiendo los Pasos, las Tradiciones y los Conceptos\u201d",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_june-july02.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 53e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u00ab Vivre les principes des AA par le parrainage \u00bb",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july03.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 54e Conf\u00e9rence des Services g\u00e9n\u00e9raux \u00ab Notre Unicit\u00e9 de but\u2014Pierre angulaire des AA \u00bb",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july04.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 55e Conf\u00e9rence des Services g\u00e9n\u00e9raux : Les bases de notre groupe d\u2019attache \u2014 Le R\u00e9tablissement, l\u2019Unit\u00e9 et le Service",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_jun-july05.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 56,000 A.A. celebran el 60 aniversario de A.A.",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept95.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 56,000 personnes c\u00e9l\u00e8brent le soixanti\u00e8me anniversaire des AA",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept95.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 56e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july06.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 57 a\u00f1os - d\u00eda a d\u00eda",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_oct-nov99.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - 57e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july07.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 58e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_jun-july08.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 59e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_summer09.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - 70 ans et c\u2019est pas fini : Le \u00ab texte de base \u00bb des AA \u00e9tablit une nouvelle marque",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_fall09.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - <<La Septi\u00e8me Tradition - un point tournant>> Th\u00e8me de la 37e Conf\u00e9rence des Services g\u00e9n\u00e9raux",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_june-july87.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - A l'occasion de son 50e anniversaire, le <<Big Book>> est reconnu comme le parrain le plus efficace dans AA",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept89.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - A.A. Llega a la Edad de la [Computadora]",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept87.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - A.A. \u00e0 l'\u00e8re de L'Ordinateur",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept87.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Autres questions sur l'anonymat",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_spring13.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Avez-vous r\u00e9fl\u00e9chi \u00e0 l'anonymat derni\u00e8rement?",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept88.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Cinquante-sept ans ! \u2014 Un jour \u00e0 la fois",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov99.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Comit\u00e9s de custodios preparan el terreno para la Conferencia",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may89.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - Comment est n\u00e9 le premier district hispanique de Los Angeles",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept02.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Comment les groupes r\u00e9agissent-ils face aux probl\u00e8mes de d\u00e9m\u00e9nagement?",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov93.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Confinada a casa \u2014 pero no sola ni lejos de A.A.",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_april-may02_1.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - Confin\u00e9e \u00e0 la maison - elle n'est ni seule ni coup\u00e9e des AA",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_april-may02.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Convenci\u00f3n de 1990: Nos Veremos en Seattle",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_oct-nov86.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - Convenci\u00f3n Internacional de 1995 Preguntas m\u00e1s frecuentes",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_feb-mar94_0.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - Cuarta Edici\u00f3n del Libro Grande: reflejo de la diversidad de la Comunidad hoy en d\u00eda",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_oct-nov01.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - Cure de rajeunissement du questionnaire se rapportant au sondage sur les membres",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_feb-mar92.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - C\u00e9l\u00e9brations du 75e anniversaire des AA",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_fall10.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - C\u00edrculo de sobriedad cada vez m\u00e1s amplios caracterizan la Convenci\u00f3n Nativoamericana",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept98.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - C\u00f3mo se origin\u00f3 el primer distrito de habla hispana de L.A.",
+          "url": "https://www.aa.org/sites/default/files/newsletters/sp_box459_aug-sept02.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "Spanish"
+        },
+        {
+          "title": "Box 459 - Des cercles d'abstinence de plus en plus grans marquent le Congr\u00e8s international AA des Am\u00e9rindiens",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept98.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Des membres tendent la main aux AA du Dakota Nord inond\u00e9",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_aug-sept97.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Des radioamateurs transportent le mouvement et r\u00e9chauffent les ondes",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov92.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        },
+        {
+          "title": "Box 459 - Des t\u00e9moignages pr\u00e9sentement en r\u00e9vision pour inclusion possible dans la quatri\u00e8me \u00e9dition du Big Book AA",
+          "url": "https://www.aa.org/sites/default/files/newsletters/fr_box459_oct-nov97.pdf",
+          "item_code": "",
+          "category": "Newsletter: Box 4-5-9",
+          "language": "French"
+        }
+      ],
+      "revised": []
+    },
     {
       "generated_utc": "2026-12-04T07:42:45Z",
       "total": 2510,
@@ -2884,43 +3754,6 @@
       "added": [],
       "removed": [],
       "revised": []
-    },
-    {
-      "generated_utc": "2026-11-10T23:08:31Z",
-      "total": 2501,
-      "first_run": false,
-      "added_count": 1,
-      "removed_count": 1,
-      "revised_count": 1,
-      "added": [
-        {
-          "title": "El apadrinamiento en los tres legados de AA",
-          "url": "https://aaws.widen.net/content/qihn3vlkj9/pdf/SMFS-243_Sponsorship_Within_AA_Three_Legacies.pdf",
-          "item_code": "SMFS-243",
-          "category": "Sponsorship",
-          "language": "Spanish"
-        }
-      ],
-      "removed": [
-        {
-          "title": "El apadrinamiento en los tres legados de AA",
-          "url": "https://aaws.widen.net/content/xrjzcuelyg/pdf/smfs-240_sponsorship_within_aa_three_legacies.pdf",
-          "item_code": "SMFS-240",
-          "category": "Sponsorship",
-          "language": "Spanish"
-        }
-      ],
-      "revised": [
-        {
-          "title": "C\u00f3mo cooperan los miembros de AA con los profesionales",
-          "url": "https://aaws.widen.net/content/i43b2djh4v/pdf/sp-29_how_aa_members_cooperate_w_professionals_online.pdf",
-          "item_code": "SP-29",
-          "category": "Pamphlets & Booklets",
-          "language": "Spanish",
-          "previous_modified": "2025-11-05",
-          "last_modified": "2026-11-10"
-        }
-      ]
     }
   ]
 }
