@@ -1,198 +1,81 @@
 {
   "latest": {
-    "generated_utc": "2026-12-03T06:49:57Z",
-    "total": 2511,
+    "generated_utc": "2026-12-04T07:42:45Z",
+    "total": 2510,
     "first_run": false,
-    "added_count": 20,
-    "removed_count": 3,
+    "added_count": 0,
+    "removed_count": 1,
     "revised_count": 2,
-    "added": [
-      {
-        "title": "03. DEUXI\u00c8ME PARTIE - (Pages 308 \u00e0 480)",
-        "url": "https://www.aa.org/sites/default/files/2026-12/FB-1_Personal_Stories_Part_II_They_Stopped_in_Time_pg_307-480.pdf",
-        "item_code": "FB-1",
-        "category": "Big Book, Steps & Traditions",
-        "language": "French"
-      },
-      {
-        "title": "07. Au secours des autres - (Pages 101 \u00e0 117)",
-        "url": "https://www.aa.org/sites/default/files/2026-12/FB-1_Chapter_7_pg_101-117.pdf",
-        "item_code": "FB-1",
-        "category": "Big Book, Steps & Traditions",
-        "language": "French"
-      },
-      {
-        "title": "07. Trabajando con los Dem\u00e1s - (P\u00e1ginas 89-104)",
-        "url": "https://www.aa.org/sites/default/files/2026-12/SB-1_Chapter_7_pg_89-104.pdf",
-        "item_code": "SB-1",
-        "category": "Big Book, Steps & Traditions",
-        "language": "Spanish"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Automne 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2008.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Automne 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2009.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Automne 2010",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2010.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Automne 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2011.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Automne 2012",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_fall_2012.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Hiver 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_winter_2008.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Hiver 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_winter_2009.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Hiver 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_winter_2011.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Printemps 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2008.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Printemps 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2009.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Printemps 2010",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2010.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Printemps 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2011.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - Printemps 2012",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_spring_2012.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2008",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2008.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2009",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2009.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2011",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2011.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      },
-      {
-        "title": "Partages Derri\u00e8re les murs - \u00c9t\u00e9 2012",
-        "url": "https://www.aa.org/sites/default/files/newsletters/ff-97_summer_2012.pdf",
-        "item_code": "FF-97",
-        "category": "Corrections",
-        "language": "French"
-      }
-    ],
+    "added": [],
     "removed": [
       {
-        "title": "03. DEUXI\u00c8ME PARTIE - (Pages 308 \u00e0 480)",
-        "url": "https://www.aa.org/sites/default/files/2021-11/fr_bigbook_personalstories_partII.pdf",
-        "item_code": "",
-        "category": "Big Book, Steps & Traditions",
-        "language": "French"
-      },
-      {
-        "title": "07. Au secours des autres - (Pages 101 \u00e0 117)",
-        "url": "https://www.aa.org/sites/default/files/2021-11/fr_bigbook_chapt7.pdf",
-        "item_code": "",
-        "category": "Big Book, Steps & Traditions",
-        "language": "French"
-      },
-      {
-        "title": "07. Trabajando con los Dem\u00e1s - (P\u00e1ginas 89-103)",
-        "url": "https://www.aa.org/sites/default/files/2021-11/sp_bigbookchapter7.pdf",
-        "item_code": "",
-        "category": "Big Book, Steps & Traditions",
-        "language": "Spanish"
+        "title": "The A.A. Group",
+        "url": "https://www.aa.org/sites/default/files/literature/assets/p-16_theaagroup.pdf",
+        "item_code": "P-16",
+        "category": "Pamphlets & Booklets",
+        "language": "English"
       }
     ],
     "revised": [
       {
-        "title": "Hoja informativa de la S\u00e9ptima Tradici\u00f3n \u2013\u2013 Sus contribuciones de la S\u00e9ptima Tradici\u00f3n",
-        "url": "https://aaws.widen.net/content/fubq3i4z4h/pdf/sf-203_7th_tradition_fact_sheet_online.pdf",
-        "item_code": "SF-203",
-        "category": "Forms, Catalogs & Order Blanks",
-        "language": "Spanish",
-        "previous_modified": "2026-11-30",
-        "last_modified": "2026-12-02"
+        "title": "Informations sur la Septi\u00e8me Tradition - Vos contributions \u00e0 la Septi\u00e8me Tradition",
+        "url": "https://aaws.widen.net/content/stn72z2jxl/pdf/ff-203_7th_tradition_fact_sheet_online.pdf",
+        "item_code": "FF-203",
+        "category": "Finance & Self-Support",
+        "language": "French",
+        "previous_modified": "2026-11-04",
+        "last_modified": "2026-12-03"
       },
       {
-        "title": "A.A. as a Resource for the Health Care Professional",
-        "url": "https://aaws.widen.net/content/tsrr4le7e4/pdf/p-23_aa_resource_hcp_online.pdf",
-        "item_code": "P-23",
-        "category": "Cooperation with the Professional Community",
-        "language": "English",
-        "previous_modified": "2026-11-24",
-        "last_modified": "2026-12-02"
+        "title": "Diff\u00e9rentes avenues vers la spiritualit\u00e9",
+        "url": "https://aaws.widen.net/content/vt92wmivg7/pdf/fp-84_many_paths_to_spirituality_online.pdf",
+        "item_code": "FP-84",
+        "category": "Pamphlets & Booklets",
+        "language": "French",
+        "previous_modified": "2025-08-28",
+        "last_modified": "2026-12-03"
       }
     ]
   },
   "runs": [
+    {
+      "generated_utc": "2026-12-04T07:42:45Z",
+      "total": 2510,
+      "first_run": false,
+      "added_count": 0,
+      "removed_count": 1,
+      "revised_count": 2,
+      "added": [],
+      "removed": [
+        {
+          "title": "The A.A. Group",
+          "url": "https://www.aa.org/sites/default/files/literature/assets/p-16_theaagroup.pdf",
+          "item_code": "P-16",
+          "category": "Pamphlets & Booklets",
+          "language": "English"
+        }
+      ],
+      "revised": [
+        {
+          "title": "Informations sur la Septi\u00e8me Tradition - Vos contributions \u00e0 la Septi\u00e8me Tradition",
+          "url": "https://aaws.widen.net/content/stn72z2jxl/pdf/ff-203_7th_tradition_fact_sheet_online.pdf",
+          "item_code": "FF-203",
+          "category": "Finance & Self-Support",
+          "language": "French",
+          "previous_modified": "2026-11-04",
+          "last_modified": "2026-12-03"
+        },
+        {
+          "title": "Diff\u00e9rentes avenues vers la spiritualit\u00e9",
+          "url": "https://aaws.widen.net/content/vt92wmivg7/pdf/fp-84_many_paths_to_spirituality_online.pdf",
+          "item_code": "FP-84",
+          "category": "Pamphlets & Booklets",
+          "language": "French",
+          "previous_modified": "2025-08-28",
+          "last_modified": "2026-12-03"
+        }
+      ]
+    },
     {
       "generated_utc": "2026-12-03T06:49:57Z",
       "total": 2511,
@@ -3036,66 +2919,6 @@
           "language": "Spanish",
           "previous_modified": "2025-11-05",
           "last_modified": "2026-11-10"
-        }
-      ]
-    },
-    {
-      "generated_utc": "2026-11-10T14:42:44Z",
-      "total": 2501,
-      "first_run": false,
-      "added_count": 2,
-      "removed_count": 2,
-      "revised_count": 2,
-      "added": [
-        {
-          "title": "Le Parrainage dans le Cadre des Trois H\u00e9ritages des AA",
-          "url": "https://aaws.widen.net/content/ye0ms8yuue/pdf/smff-243_sponsorship_within_aa_three_legacies.pdf",
-          "item_code": "SMFF-243",
-          "category": "Sponsorship",
-          "language": "French"
-        },
-        {
-          "title": "Sponsorship Within AA's Three Legacies",
-          "url": "https://aaws.widen.net/content/msknmo2s5p/pdf/smf-243_sponsorship_within_aa_three_legacies.pdf",
-          "item_code": "SMF-243",
-          "category": "Sponsorship",
-          "language": "English"
-        }
-      ],
-      "removed": [
-        {
-          "title": "Le Parrainage dans le Cadre des Trois H\u00e9ritages des AA",
-          "url": "https://aaws.widen.net/content/ye0ms8yuue/pdf/smf-240fr_sponsorship_within_aa_three_legacies.pdf",
-          "item_code": "SMF-240",
-          "category": "Sponsorship",
-          "language": "French"
-        },
-        {
-          "title": "Sponsorship Within AA's Three Legacies",
-          "url": "https://aaws.widen.net/content/msknmo2s5p/pdf/smf-240_sponsorship_within_aa_three_legacies.pdf",
-          "item_code": "SMF-240",
-          "category": "Sponsorship",
-          "language": "English"
-        }
-      ],
-      "revised": [
-        {
-          "title": "Gu\u00edas de AA acerca de comit\u00e9s de Tratamiento",
-          "url": "https://aaws.widen.net/content/a9ijkvep7j/pdf/smg-14_treatment_online.pdf",
-          "item_code": "SMG-14",
-          "category": "Treatment & Accessibilities",
-          "language": "Spanish",
-          "previous_modified": "2024-02-13",
-          "last_modified": "2026-11-09"
-        },
-        {
-          "title": "Carrying the Message Behind These Walls",
-          "url": "https://aaws.widen.net/content/sshboqwoxu/pdf/f-108_carrying_the_message_behind_these_walls_online.pdf",
-          "item_code": "F-108",
-          "category": "Forms, Catalogs & Order Blanks",
-          "language": "English",
-          "previous_modified": "2025-06-18",
-          "last_modified": "2026-11-09"
         }
       ]
     }

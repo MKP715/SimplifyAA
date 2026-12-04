@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-03T06:49:57Z",
-  "generated_date": "December 03, 2026",
+  "generated_utc": "2026-12-04T07:42:45Z",
+  "generated_date": "December 04, 2026",
   "source": "https://www.aa.org",
-  "total_pdfs": 2511,
-  "pages_crawled": 5449,
-  "broken_links": 29,
-  "total_bytes": 2356275319,
+  "total_pdfs": 2510,
+  "pages_crawled": 5458,
+  "broken_links": 30,
+  "total_bytes": 2356011004,
   "categories": {
     "Newsletter: Box 4-5-9": 601,
     "Corrections": 237,
@@ -13,7 +13,7 @@
     "Newsletter: About A.A.": 200,
     "Flyers & Announcements": 177,
     "Regional Forums": 103,
-    "Pamphlets & Booklets": 96,
+    "Pamphlets & Booklets": 95,
     "Public Information": 92,
     "G.S.O. Quarterly Report": 90,
     "Newsletter: Markings (Archives)": 87,
@@ -49,7 +49,7 @@
   "sections": {
     "Newsletters": 1039,
     "Carrying the Message": 420,
-    "Literature": 350,
+    "Literature": 349,
     "Forms & Catalogs": 219,
     "Conference & Events": 137,
     "Service Structure": 79,
@@ -61,7 +61,7 @@
     "Archives & History": 26
   },
   "languages": {
-    "English": 940,
+    "English": 939,
     "Spanish": 798,
     "French": 773
   },
@@ -105,13 +105,13 @@
     "Military": 3
   },
   "translation_groups": 724,
-  "translated_documents": 2146,
-  "added_since_last_run": 20,
-  "removed_since_last_run": 3,
+  "translated_documents": 2145,
+  "added_since_last_run": 0,
+  "removed_since_last_run": 1,
   "revised_since_last_run": 2,
   "item_code_families": {
     "Forms, Catalogs & Order Blanks": 744,
-    "Pamphlets & Booklets": 182,
+    "Pamphlets & Booklets": 181,
     "Service Material": 136,
     "A.A. Guidelines": 63,
     "Books & Big Book": 37,
@@ -121,7 +121,7 @@
     "Newsletters & Bulletins": 1
   },
   "http": {
-    "http_ok": 7994,
+    "http_ok": 8003,
     "http_403": 10,
     "http_404": 12,
     "http_fail": 5
